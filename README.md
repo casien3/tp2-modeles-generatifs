@@ -37,3 +37,16 @@ uv add ipykernel torch torchvision torcheval matplotlib
 ## Étudiant
 
 Mohamed Alami Hassani
+
+
+## Démonstration
+
+[Ouvrir le notebook avec les résultats et les figures](./modeles_generatifs.ipynb)
+
+| Modèle | Ce que l’on voit | Résultat enregistré sur le jeu de test |
+| --- | --- | --- |
+| Classifieur MLP | Le chiffre reconnu sur MNIST | **96,29 %** d’exactitude |
+| Autoencodeur | L’image d’origine et sa reconstruction | **0,0451** d’erreur quadratique moyenne |
+| VAE | Des chiffres générés à partir de l’espace latent | **144,02** de perte moyenne par image |
+
+Pour la présentation, afficher une reconstruction, puis la grille des chiffres générés par le VAE.
